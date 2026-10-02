@@ -16,6 +16,7 @@
 
 **as raízes**
 [κυβερνητικός · πολιορκητικός](O-kybernetikos-e-o-poliorketikos)
+[Kant e os limites do admissível](Kant-e-os-limites-do-admissivel)
 
 **a arquitetura**
 [A pirâmide 1·2·3](A-piramide)
