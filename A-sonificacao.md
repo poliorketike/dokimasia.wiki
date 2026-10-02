@@ -2,6 +2,14 @@
 
 <img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/prints/04-sintetizador.webp" width="330" align="right">
 
+**[🎧 ouça (MP3, 24 s)](https://github.com/poliorketike/dokimasia/blob/main/av/grafo.mp3)** ·
+**[▶ com imagem (MP4)](https://github.com/poliorketike/dokimasia/blob/main/av/grafo.mp4)**
+
+O arquivo foi renderizado **fora do navegador com o mesmo mapeamento** que o console usa ao vivo,
+lido do `/verbum/grafo` de verdade: 203 nós, 420 arestas, 6 níveis, grau máximo 35. O que muda é só
+o renderizador — os números são os mesmos. Os quatro motores entram em sequência: cachoeira,
+cordas, sino e vidro.
+
 **Sonificação, não trilha sonora.** Cada som vem de uma medida do corpus; **nada toca porque soaria
 bem**.
 

@@ -27,6 +27,15 @@ sonificável e — a parte que importa — **epistemicamente vulnerável**.
 Esta wiki é a arquitetura inteira, página por página. O repositório é a vitrine; aqui está o
 raciocínio.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/av/grafo.gif" width="100%" alt="o grafo em movimento">
+
+**[▶ o vídeo com áudio](https://github.com/poliorketike/dokimasia/blob/main/av/grafo.mp4)** ·
+**[🎧 só a sonificação](https://github.com/poliorketike/dokimasia/blob/main/av/grafo.mp3)**
+
+</div>
+
 ---
 
 ## Por onde começar

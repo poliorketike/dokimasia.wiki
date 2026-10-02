@@ -1,6 +1,8 @@
 # As duas geometrias
 
-<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/prints/03-poincare.webp" width="100%">
+<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/av/poincare.gif" width="100%" alt="o disco hiperbólico em movimento">
+
+*As arestas são geodésicas, e a corrente corre por dentro delas — por isso curva junto.*
 
 ## Euclidiana
 

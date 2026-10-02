@@ -1,6 +1,8 @@
 # O grafo da memória
 
-<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/prints/02-grafo.webp" width="100%">
+<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/av/grafo.gif" width="100%" alt="o grafo girando, com a água correndo">
+
+*Modo operacional — sem o campo e sem o baralho, só a grade atrás. O desenho ganha 128 px de lado.*
 
 É o que o vídeo mostra, e o maior módulo visual do console.
 
