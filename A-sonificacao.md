@@ -28,6 +28,23 @@ correnteza muda o andamento, **porque é literalmente o mesmo número**.
 Escala **dórica** sobre tônica D2 (73,42 Hz) — a mesma do sequenciador do console, para os dois
 instrumentos conviverem.
 
+## O set de um minuto
+
+<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/av/set.gif" width="100%" alt="o set">
+
+**[▶ 60 s com áudio](https://github.com/poliorketike/dokimasia/blob/main/av/set.mp4)** · **[🎧 só o áudio](https://github.com/poliorketike/dokimasia/blob/main/av/set.mp3)**
+
+Timbres entrando e saindo, tônica andando pelos graus da dórica (D2 → F2 → A2 → G2 → D2), período
+de 2,6 s a 1,4 s e de volta a 4,0 s, registro de uníssono a quintas a oitavas — e o **ruído marrom**
+(12–24 s) e o **sequenciador medieval** (30–42 s) entrando pontualmente por cima.
+
+**A tônica não é aleatória**: anda pelos graus da escala, então as trocas caem *dentro* dela em vez
+de cortá-la. Randomizar sem escala daria mudança, não modulação.
+
+A partitura é **uma só, lida pelos dois lados** — o navegador a executa enquanto o vídeo grava, e o
+renderizador offline lê os mesmos eventos para o áudio. Mesma regra da cena do grafo: uma leitura,
+dois consumidores. Está em [](https://github.com/poliorketike/dokimasia/blob/main/av/set-partitura.py).
+
 ## Os oito motores
 
 Motores distintos, **não um filtro no mesmo som**:
