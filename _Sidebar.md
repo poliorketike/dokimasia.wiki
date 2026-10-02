@@ -14,6 +14,9 @@
 [As cinco classes](As-cinco-classes-epistemicas)
 [Os portões](Os-portoes)
 
+**as raízes**
+[κυβερνητικός · πολιορκητικός](O-kybernetikos-e-o-poliorketikos)
+
 **a arquitetura**
 [A pirâmide 1·2·3](A-piramide)
 [As quatro camadas](As-quatro-camadas)
