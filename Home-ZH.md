@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/art/dokimasia.jpeg" width="100%" alt="ΔΟΚΙΜΑΣΙΑ">
+<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/art/astraldokimasia.jpg" width="100%" alt="ΔΟΚΙΜΑΣΙΑ">
 
 # ΔΟΚΙΜΑΣΙΑ
 

@@ -1,5 +1,9 @@
 # Κατάσκοπος · Ἀνατομή · Ἔργα
 
+<img src="https://raw.githubusercontent.com/poliorketike/dokimasia/main/art/astraldokimasia.jpg" width="100%" alt="ΚΑΤΑΣΚΟΠΟΣ, ΑΝΑΤΟΜΗ e ΕΡΓΑ à direita do quadro; o dueto e o quarteto no centro">
+
+<sub>À direita do quadro, a cadeia: o batedor levanta o terreno, a anatomia paga a compreensão **uma vez**, e as obras saem em N. À esquerda, ΚΑΤΑΣΚΟΠΟΣ com o corvo. No centro, ΥΡΥΑΠΥ e ΠΑΛΑΜΗΔΗΣ, e as seis cartas na base.</sub>
+
 O vocabulário da camada operacional já existia — e é do cerco, porque o problema é o mesmo:
 
 > **Não se assalta terreno que não foi levantado.**
