@@ -1,3 +1,7 @@
+**🌐 [PT](Home) · [EN](Home-EN) · [ES](Home-ES) · [中文](Home-ZH)**
+
+---
+
 ### ΔΟΚΙΜΑΣΙΑ
 
 **[⌂ Início](Home)**
